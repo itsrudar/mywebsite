@@ -1,2 +1,0 @@
-# mywebsite
-rudra's website
